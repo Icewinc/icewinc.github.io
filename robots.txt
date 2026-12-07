@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://icewinc.github.io/sitemap.xml
